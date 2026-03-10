@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGINATION H.W</title>
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<style>
+    .pagination {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .page-item {
+        margin: 0 5px;
+    }
+
+    .page-link {
+        color: #007bff;
+        text-decoration: none;
+        padding: 8px 12px;
+        border: 1px solid #dee2e6;
+        border-radius: 4px;
+    }
+    .page-link:hover {
+        background-color: #f8f9fa;
+        border-color: #dee2e6;
+    }
+</style>
+<body>
+    <div class="container">
+        <center><h1 style="color: orange;">codingal</h1></center>
+        <h2>Pagination</h2>
+        <p>example of pagination </p>
+        <!-- declare the pagination on class-->
+        <ul class="pagination">
+            <!-- declare the item in the group  -->
+            <li class="page-item"><a class="page-link" href="#">back</a></li>
+            <!-- rest the pagination item-->
+            <li class="page-item"><a class="page-link" href="#">1</a></li>
+
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+
+            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+        </ul>
+    </div>
+</body>
+</html>
